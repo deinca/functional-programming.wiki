@@ -13,3 +13,4 @@ Of een infographic waar je de voorwerpen van klein naar groot kan zien. De oorsp
 
 ## Concept
 Toen er een voorbeeld werd weergegeven dat je een infographic kon maken van klein naar groot. Kreeg ik gelijk een idee om dit als uitgangspunt te nemen en dit uit te werken. Het idee is om alle voorwerpen/vormen op een groot rechthoekig boord te weer te geven. 
+
