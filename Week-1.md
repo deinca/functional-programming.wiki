@@ -10,3 +10,6 @@ Top 10 van het meest:
 * Voorwerpen / Vormen
 
 Of een infographic waar je de voorwerpen van klein naar groot kan zien. De oorspronkelijke idee is om deze infographic langs de muur te plaatsen zodat men gelijk de indruk kan hebben wat er allemaal is verzameld. Zodat de hele collectie voorgeteld wordt.
+
+## Concept
+Toen er een voorbeeld werd weergegeven dat je een infographic kon maken van klein naar groot. Kreeg ik gelijk een idee om dit als uitgangspunt. 
