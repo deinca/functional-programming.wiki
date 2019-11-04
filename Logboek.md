@@ -1,10 +1,10 @@
 ## 4 November 
 Op deze dag heb ik de opdracht gekregen van Rick Herder. Aan de hand van de presentatie van Rick ben ik op een idee gekomen voor mijn concept. Door middel van de onderstaande aantekeningen heb ik een debriefing kunnen maken voor mezelf zodat ik de opdracht goed kon kaderen.
-[img 1]
+![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-1.jpg)
 Hierna zat ik te denken aan het concept die ik wil uitwerken binnen deze twee weken. Eerst wilde ik mijn infographic uitwerken door de hele collectie van de kleinste object die tot de grootste object te projecteren in een interactieve boord. Door wat overleg met mijn klasgenoten is heb ik een ander kijken gekregen om het concept wat specifieker te maken waardoor ik een twijfel kreeg om het concept breed te houden. Hierom heb ik dit aan mijn docent voorgesteld en heb ik de feedback gekregen dat het inderdaad handiger is om het zo specifiek mogelijk te houden want dan wordt het concept realistisch binnen de tijd dat we krijgen om het concept uit te werken. Omdat ik benieuwd was naar hoe dit uitgewerkt kon worden, heb ik een demonstratie en uitleg gekregen van Wiebe hoe hij de Buddah beelden op verschillende maten kon filteren door middel van JavaScript. Dit heeft mij zeker laten voelen waardoor ik verder met mijn concept kon gaan en fijn vond dat hij open stond voor feedback als de tijd erop komt dat ik dat nodig heb.
 
 Hieronder staan de schetsen en aantekeningen die ik ondertussen heb moeten maken om tot mijn concept te komen.
-[img 1]
-[img 1]
-[img 1]
-[img 1]
+![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-2.jpg)
+![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-3.jpg)
+![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-4.jpg)
+![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-5.jpg)
