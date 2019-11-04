@@ -11,3 +11,4 @@ Hieronder kan je de inhoud van deze wiki zien.
 * [Logboek](https://github.com/Loquino/functional-programming/wiki/Logboek)
 ### Extra
 * [Extra Efforts](https://github.com/Loquino/functional-programming/wiki/Extra-effort)
+* [Bronnen](https://github.com/Loquino/functional-programming/wiki/Bronnen)
