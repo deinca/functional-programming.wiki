@@ -8,3 +8,5 @@ Hieronder staan de schetsen en aantekeningen die ik ondertussen heb moeten maken
 ![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-3.jpg)
 ![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-4.jpg)
 ![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-5.jpg)
+
+## 5 November
