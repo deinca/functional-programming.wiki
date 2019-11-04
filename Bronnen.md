@@ -1,3 +1,3 @@
-* Het gaat goed met musea, maar... | [current-page:pager]Cultuurindex Nederland. (2018, October 5). Boekmanstichting. Retrieved November 4, 2019, from [https://www.boekman.nl/actualiteit/cijfers-in-context/het-gaat-goed-met-musea-maar/](https://www.boekman.nl/actualiteit/cijfers-in-context/het-gaat-goed-met-musea-maar/)
+1. Het gaat goed met musea, maar... | [current-page:pager]Cultuurindex Nederland. (2018, October 5). Boekmanstichting. Retrieved November 4, 2019, from [https://www.boekman.nl/actualiteit/cijfers-in-context/het-gaat-goed-met-musea-maar/](https://www.boekman.nl/actualiteit/cijfers-in-context/het-gaat-goed-met-musea-maar/)
 
 Deze bron is gebruikt om achter te komen wat de gemiddelde mensen zijn die de musea bezoeken.
