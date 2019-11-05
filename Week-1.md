@@ -31,6 +31,7 @@ De data dat ik wil gaan gebruiken binnen geluidsmiddelen zijn:
 
 ### Query
 #+ summary: Get photos through edm:object
+
 `
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
@@ -52,4 +53,5 @@ SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
   ?cho dc:description ?bes.
   FILTER langMatches(lang(?title), "ned")
 } LIMIT 10
+
 `
