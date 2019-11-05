@@ -21,6 +21,7 @@ Tot nu toe wil ik mij hierop focussen en als longshot ideeën. Wil ik kijken of 
 
 ## Data gebruik
 De data dat ik wil gaan gebruiken zijn:
+
 **Hoofd onderwerp**
 - Geluidsmidellen
 Data soort ophalen
