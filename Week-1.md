@@ -18,3 +18,6 @@ Toen er een voorbeeld werd weergegeven dat je een infographic kon maken van klei
 
 ## Sub-concepten
 Tot nu toe wil ik mij hierop focussen en als longshot ideeën. Wil ik kijken of je nog op landen kan filteren.
+
+## Data gebruik
+De data dat ik wil gaan gebruiken is.
