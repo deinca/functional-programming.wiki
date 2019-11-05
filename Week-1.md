@@ -20,11 +20,8 @@ Toen er een voorbeeld werd weergegeven dat je een infographic kon maken van klei
 Tot nu toe wil ik mij hierop focussen en als longshot ideeën. Wil ik kijken of je nog op landen kan filteren.
 
 ## Data gebruik
-De data dat ik wil gaan gebruiken zijn:
+De data dat ik wil gaan gebruiken binnen geluidsmiddelen zijn:
 
-**Hoofd onderwerp**
-- Geluidsmidellen
-Data soort ophalen
 * Lengte
 * Naam
 * Afbeeldingen
