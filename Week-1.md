@@ -37,17 +37,14 @@ PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX edm: <http://www.europeana.eu/schemas/edm/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-
 SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
-
   <https://hdl.handle.net/20.500.11840/termmaster1248> skos:narrower* ?type .
-  ?type skos:prefLabel ?typeLabel .
-
-  ?cho edm:object ?type .
-  ?cho dc:title ?title .
+  ?type skos:prefLabel ?typeLabel.
+  ?cho edm:object ?type.
+  ?cho dc:title ?title.
   ?cho dct:extent ?lengte.
   ?cho dct:created ?datum.
   ?cho edm:isShownBy ?afb.
   ?cho dc:description ?bes.
   FILTER langMatches(lang(?title), "ned")
-} LIMIT 10`
+}LIMIT 10`
