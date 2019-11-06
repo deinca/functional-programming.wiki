@@ -11,6 +11,6 @@ Hieronder staan de schetsen en aantekeningen die ik ondertussen heb moeten maken
 
 ## 5 November
 Vandaag heb ik zitten stoeien met de data queries. Het was eerst niet een groot succes want het lukte mij steeds niet om de juiste data op te halen van geluidmiddelen. In plaats van verschillende data kreeg ik steeds dezelfde data values terug en het waren niet eens geluidsmiddelen. Na veel gevraagd aan klasgenoten om mij heen heb ik het zelf de poging gewaagt om de NMVW Sparql documentatie goed te lezen en een voorbeeld query gebruikt en toen werkte het. 
-In de tussen tijd had ik mijn concept gepresenteerd aan de klant en ik kreeg feedback hierop. Mijn concept zal dus wat aangepast worden die te lezen is op week 1[url].
+In de tussen tijd had ik mijn concept gepresenteerd aan de klant en ik kreeg feedback hierop. Mijn concept zal dus wat aangepast worden die te lezen is op [week 1](https://github.com/Loquino/functional-programming/wiki/Week-1).
 Nu dat ik de juiste data kan ophalen en feedback heb gekregen van de opdrachtgever kan ik morgen verder met de volgende zoals: Data verschonen en mijn concept itereren.
 
