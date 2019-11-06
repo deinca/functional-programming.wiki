@@ -14,3 +14,8 @@
 
 **>** Gebruikt als controleer code.
 ‌
+###Inspiratie bronnen
+
+5. roberrrt-s. (2016, January 27). roberrrt-s/fijnstof-amsterdam. GitHub. Retrieved November 6, 2019, from https://github.com/roberrrt-s/fijnstof-amsterdam/blob/master/data/data.js
+
+‌
