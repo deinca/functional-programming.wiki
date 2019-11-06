@@ -19,6 +19,12 @@ Toen er een voorbeeld werd weergegeven dat je een infographic kon maken van klei
 ## Sub-concepten
 Tot nu toe wil ik mij hierop focussen en als longshot ideeën. Wil ik kijken of je nog op landen kan filteren.
 
+## Feedback -> Concept iteratie
+Na dat ik het concept het gepresenteerd aan Rick Herder heb ik de volgende feedback gekregen:
+* Het interactieve boord moet een relatie hebben met de bezoeker. Nu weet je als bezoeker niet zo goed wat je aan het interactieve board hebt.
+* Misschien kan ik iets doen met een camera die een bepaalde vorm detecteert en daarbij een bijpassend afbeelding, standbeeld wordt weergegeven.
+* Het zou mooi zijn dat het niet alleen voor een specifiek onderwerp gaat maar dat je voor verschillende categorieën kan gebruiken.
+
 ## Data gebruik
 De data dat ik wil gaan gebruiken binnen geluidsmiddelen zijn:
 
