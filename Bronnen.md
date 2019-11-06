@@ -1,3 +1,11 @@
 1. Het gaat goed met musea, maar... | [current-page:pager]Cultuurindex Nederland. (2018, October 5). Boekmanstichting. Retrieved November 4, 2019, from [https://www.boekman.nl/actualiteit/cijfers-in-context/het-gaat-goed-met-musea-maar/](https://www.boekman.nl/actualiteit/cijfers-in-context/het-gaat-goed-met-musea-maar/)
 
-Deze bron is gebruikt om achter te komen wat de gemiddelde mensen zijn die de musea bezoeken.
+**>** Gebruikt om achter te komen wat de gemiddelde mensen zijn die de musea bezoeken.
+
+2. Traversy Media. (2019). YouTube. YouTube. Retrieved November 6, 2019, from https://www.youtube.com/watch?v=L72fhGm1tfE
+
+**>** Gebruikt om mijn express applicatie te maken. 
+
+3. Fun Fun Function. (2019). YouTube. YouTube. Retrieved November 6, 2019, from https://www.youtube.com/watch?v=BMUiFMZr7vk
+
+**>** Gebruikt om inspiratie te krijgen hoe je functioneel kan programmeren.
