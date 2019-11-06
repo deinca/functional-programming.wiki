@@ -24,4 +24,5 @@
 
 7. kriskuiper. (2019). kriskuiper/functional-programming. GitHub. Retrieved November 6, 2019, from https://github.com/kriskuiper/functional-programming/blob/master/src/lib/format-length-for-result.js
 
+
 ‌
