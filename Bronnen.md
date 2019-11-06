@@ -20,4 +20,8 @@
 
 5. roberrrt-s. (2016, January 27). roberrrt-s/fijnstof-amsterdam. GitHub. Retrieved November 6, 2019, from https://github.com/roberrrt-s/fijnstof-amsterdam/blob/master/data/data.js
 
+6. roberrrt-s. (2016, February). roberrrt-s/fijnstof-amsterdam. GitHub. Retrieved November 6, 2019, from https://github.com/roberrrt-s/fijnstof-amsterdam/blob/master/js/main.js
+
+7. kriskuiper. (2019). kriskuiper/functional-programming. GitHub. Retrieved November 6, 2019, from https://github.com/kriskuiper/functional-programming/blob/master/src/lib/format-length-for-result.js
+
 ‌
