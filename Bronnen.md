@@ -9,3 +9,8 @@
 3. Fun Fun Function. (2019). YouTube. YouTube. Retrieved November 6, 2019, from https://www.youtube.com/watch?v=BMUiFMZr7vk
 
 **>** Gebruikt om inspiratie te krijgen hoe je functioneel kan programmeren.
+
+4. Normalizing + Transforming introduction. (2019). CodePen. Retrieved November 6, 2019, from https://codepen.io/robertspier/pen/oNNqVNX?editors=0002
+
+**>** Gebruikt als controleer code.
+‌
