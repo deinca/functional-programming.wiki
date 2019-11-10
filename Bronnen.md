@@ -20,16 +20,18 @@
 
 6‌. The Coding Train. (2019). YouTube. YouTube. Retrieved November 10, 2019, from https://www.youtube.com/watch?v=H4awPsyugS0&t=770s
 
-**>** ‌Gebruikt om een tutorial te zien over higher order functions
+7. The Coding Train. (2019). YouTube. YouTube. Retrieved November 10, 2019, from https://www.youtube.com/watch?v=EnYlhbpzhU4
+
+**>** ‌Gebruikt om een tutorial te zien over Higher order functions
 
 ### Inspiratie bronnen
 
 
-5. roberrrt-s. (2016, January 27). roberrrt-s/fijnstof-amsterdam. GitHub. Retrieved November 6, 2019, from https://github.com/roberrrt-s/fijnstof-amsterdam/blob/master/data/data.js
+8. roberrrt-s. (2016, January 27). roberrrt-s/fijnstof-amsterdam. GitHub. Retrieved November 6, 2019, from https://github.com/roberrrt-s/fijnstof-amsterdam/blob/master/data/data.js
 
-6. roberrrt-s. (2016, February). roberrrt-s/fijnstof-amsterdam. GitHub. Retrieved November 6, 2019, from https://github.com/roberrrt-s/fijnstof-amsterdam/blob/master/js/main.js
+9. roberrrt-s. (2016, February). roberrrt-s/fijnstof-amsterdam. GitHub. Retrieved November 6, 2019, from https://github.com/roberrrt-s/fijnstof-amsterdam/blob/master/js/main.js
 
-7. kriskuiper. (2019). kriskuiper/functional-programming. GitHub. Retrieved November 6, 2019, from https://github.com/kriskuiper/functional-programming/blob/master/src/lib/format-length-for-result.js
+10. kriskuiper. (2019). kriskuiper/functional-programming. GitHub. Retrieved November 6, 2019, from https://github.com/kriskuiper/functional-programming/blob/master/src/lib/format-length-for-result.js
 
 
 ‌
