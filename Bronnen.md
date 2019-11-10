@@ -13,7 +13,14 @@
 4. Normalizing + Transforming introduction. (2019). CodePen. Retrieved November 6, 2019, from https://codepen.io/robertspier/pen/oNNqVNX?editors=0002
 
 **>** Gebruikt als controleer code.
-‌
+
+5. Traversy Media. (2019). YouTube. YouTube. Retrieved November 10, 2019, from https://www.youtube.com/watch?v=rRgD1yVwIvE&t=2s
+
+**>** Gebruikt om een tutorial te zien over de Order functions.
+
+6‌. The Coding Train. (2019). YouTube. YouTube. Retrieved November 10, 2019, from https://www.youtube.com/watch?v=H4awPsyugS0&t=770s
+
+**>** ‌Gebruikt om een tutorial te zien over higher order functions
 
 ### Inspiratie bronnen
 
