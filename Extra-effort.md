@@ -46,6 +46,11 @@ Tools
 
 ## PERSOON 1 • Fotograaf Bert Spaan
 Project -> Waar ben ik? on github
+
+**Patronen**
 Door onderzoek te doen naar databases kom je op gekke leuke en verschiellende patronen vinden.
 Hierdoor kom je iets te weten waar je meestal niet bij stil staat zoals:
 Gebouwen -> Wat is een gebouw ? -> een gebouw is pas een gebouw als die een deur heeft.
+
+
+
