@@ -48,9 +48,15 @@ Tools
 Project -> Waar ben ik? on github
 
 **Patronen**
+
 Door onderzoek te doen naar databases kom je op gekke leuke en verschiellende patronen vinden.
 Hierdoor kom je iets te weten waar je meestal niet bij stil staat zoals:
 Gebouwen -> Wat is een gebouw ? -> een gebouw is pas een gebouw als die een deur heeft.
 
+NYC Space/time poject 
+-> historische kaart van New york
+-> the chaging new york 
+-> Geoff boeing: comparing us state with compas
 
-
+Heel veel foto's -> public domain 
+data.amsterdam.nl 
