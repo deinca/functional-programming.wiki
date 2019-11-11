@@ -4,6 +4,8 @@
 
 # Gast colleges
 
+## PERSOON 1
+
 Voorbeelden
 - QR Code -> een gebouw laten zien
 
@@ -36,10 +38,14 @@ For whom vou
 -
 - test with users early and often to get deedback and uncover new isignt 
 
-
-
 crate step by step us cases to outline their proces
 
 Tools
 * Monjofi 
 * Anker
+
+## PERSOON 1 • Fotograaf Bert Spaan
+Project -> Waar ben ik? on github
+Door onderzoek te doen naar databases kom je op gekke leuke en verschiellende patronen vinden.
+Hierdoor kom je iets te weten waar je meestal niet bij stil staat zoals:
+Gebouwen -> Wat is een gebouw ? -> een gebouw is pas een gebouw als die een deur heeft.
