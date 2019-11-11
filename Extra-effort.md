@@ -16,6 +16,34 @@ let vermenigvuldigdoordrie = multiplicator(3);
 vermenigvuldigdoortwee(2);
 vermenigvuldigdoordrie(3);
 
+**ARROW FUNCTIONS**
+Voorbeeld:
+function(x){
+        return x * factor;
+    }
+
+Dit kan gebruikt worden als de functie meer dan twee parameters nodig heeft.
+(x,y) => {
+    return x * factor
+    return y * factor 
+}
+
+**One line code**
+
+Dit kan gebruikt worden als de functie meer dan één parameter nodig heeft.
+x => {
+    return x * factor 
+}
+
+Als je één parameter hebt en ook een rij code dan hoef je ook niet de {} te gebruiken
+x => return x * factor 
+
+**HIGHER ORDER FUNCTION & ARROW FUNCTION**
+
+function multiplicator(factor){
+    return x => return x * factor
+}
+
 ```
 
 # Turorials
