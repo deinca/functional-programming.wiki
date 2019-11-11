@@ -18,7 +18,7 @@
 
 **>** Gebruikt om een tutorial te zien over de Order functions.
 
-6‌. The Coding Train. (2019). YouTube. YouTube. Retrieved November 10, 2019, from https://www.youtube.com/watch?v=H4awPsyugS0&t=770s
+6. The Coding Train. (2019). YouTube. YouTube. Retrieved November 10, 2019, from https://www.youtube.com/watch?v=H4awPsyugS0&t=770s
 
 7. The Coding Train. (2019). YouTube. YouTube. Retrieved November 10, 2019, from https://www.youtube.com/watch?v=EnYlhbpzhU4
 
