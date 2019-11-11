@@ -15,6 +15,7 @@ Voorbeelden
  - 
 User research
 - Understand context where when why who
+- geoguessr
 - '' problems they are trying to slolve
 - '' thei daily atas and goals 
 
