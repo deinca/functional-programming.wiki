@@ -1,8 +1,22 @@
 # Aantekeningen
 High order function -> Voorbeeld Multiplier 
-'''
-Voorbeeld
-'''
+
+```
+// test multiplicator funtie 
+function multiplicator(factor){
+    return function(x){
+        return x * factor;
+    }
+}
+// Ik maak variabelen met een factor hieronder waar
+let vermenigvuldigdoortwee = multiplicator(2);
+let vermenigvuldigdoordrie = multiplicator(3);
+
+// dit zijn commendos die gebruikt kunnen worden om te testen of de multiplicators werken.
+vermenigvuldigdoortwee(2);
+vermenigvuldigdoordrie(3);
+
+```
 
 # Turorials
 
