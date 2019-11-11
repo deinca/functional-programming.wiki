@@ -1,5 +1,7 @@
 # Aantekeningen
 
+# Turorials
+
 # Gast colleges
 
 Voorbeelden
@@ -32,7 +34,8 @@ For whom vou
 ## design state & testing
 -
 -
--
+- test with users early and often to get deedback and uncover new isignt 
+
 
 
 crate step by step us cases to outline their proces
