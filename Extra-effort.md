@@ -1,4 +1,8 @@
 # Aantekeningen
+High order function -> Voorbeeld Multiplier 
+'''
+Voorbeeld
+'''
 
 # Turorials
 
