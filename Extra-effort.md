@@ -1,4 +1,7 @@
 # Aantekeningen
+
+# Tutorials
+
 High order function -> Voorbeeld Multiplier 
 
 ```
@@ -45,8 +48,6 @@ function multiplicator(factor){
 }
 
 ```
-
-# Turorials
 
 # Gast colleges
 
