@@ -17,3 +17,9 @@ Nu dat ik de juiste data kan ophalen en feedback heb gekregen van de opdrachtgev
 ![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-7.jpg)
 ![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-8.jpg)
 ![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-9.jpg)
+
+## 6
+Op deze dag was bezig om de data op te schonen. 
+
+## 7 & 8 November
+Helaas was ik deze dagen ziek en heb ik mij niet goed gevoeld om alles af te maken 
