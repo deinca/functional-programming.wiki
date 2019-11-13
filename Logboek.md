@@ -25,7 +25,17 @@ Op deze dag was bezig om de data op te schonen.
 Helaas was ik deze dagen ziek en heb ik mij niet goed gevoeld om alles af te maken 
 
 ## 11 November Ma
+* Colleges van 2 gastsprekers 
+* Concept 2.0 bijwerken en verzinnen
+* Tutorials gegeken
+
 ## 12 November Di
+* Data opgeschoond
+* Regex toegepast
+
 ## 13 November Wo
+* Concept vormgeven in CSS
+* D3 tutorials 
+
 ## 14 November Do
 ## 15 November Vr
