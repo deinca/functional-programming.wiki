@@ -35,6 +35,11 @@
 
 11. Mohan Ram. (2010, December 14). How to convert all elements in an array to integer in JavaScript? Stack Overflow. Retrieved November 14, 2019, from https://stackoverflow.com/questions/4437916/how-to-convert-all-elements-in-an-array-to-integer-in-javascript
 
+12. Mohan Ram. (2010, December 14). How to convert all elements in an array to integer in JavaScript? Stack Overflow. Retrieved November 14, 2019, from https://stackoverflow.com/questions/4437916/how-to-convert-all-elements-in-an-array-to-integer-in-javascript
+
+‌13. 9 Ways To Remove  Elements From A JavaScript Array [Examples]. (2018, April 19). Love2Dev. Love2Dev. Retrieved November 14, 2019, from https://love2dev.com/blog/javascript-remove-from-array/
+
+‌
 ‌
 
 ‌
