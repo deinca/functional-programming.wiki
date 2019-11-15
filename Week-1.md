@@ -121,3 +121,20 @@ return fetched;
     
 };
 ```
+Met die code lukte mij om de rouwe data weer te geven. Maar ik had nog niet de kennis om de data op te halen van de Sparql query. Om mijn project verder uit te werken en om aan de slag te gaan heb ik samen met Kris tot het idee gekomen om de spqarql data te download in een json file. ( De code hierboven doet het ook maar ik wist niet goed wat ik ermee moest doen. )
+## Data filteren 
+Nadat ik de data handmatig van de json file naar een javaScript hebt gekopiert. Ben ik gaan starten om eerst alleen de lengtes op te halen van de data die ik heb gedownload.
+
+Na veel uitproberen is het mij gelukt om deze functie te maken:
+```js
+    let dataArray = results.map(result => result.lengte.value);
+    //console.log(dataArray)
+``` 
+Dit was mij gelukt door naar de video tutorial te bekijken van [The code train](https://www.youtube.com/watch?v=H4awPsyugS0&t=770s) :
+**Voorbeeld**
+```js
+function multiplicator(factor){
+    return x => return x * factor
+}
+```
+De uitgebreide uitleg van deze bron staat in de pagina 
