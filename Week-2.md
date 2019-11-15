@@ -57,6 +57,11 @@ Dit geïnventariseerd heb de onderstaande code kunnen opstellen:
                 .replace(/\s\d/g, '')
                 
         );
+
+    // Als de waardes in een array onder de '10' zijn haal ze dan weg van de array
+    function isBigEnough(value) {
+        return value >= 10;
+      }
     
 ```
 
@@ -76,12 +81,20 @@ Met de schone data moest ik in een korte tijd achter zien te komen hoe ik de dat
 Hiervoor moest ik eerst de schone data die in een string werd terug gegeven omzetten in een array. Dit heb ik gedaan met de onderstaande code:
 
 ```js
-// Haal de verschoonde data op en maak vna de string nummer naar array values.
+// Haal de verschoonde data op en maak van de string nummer naar array values.
     let arr = cleaning;
     arr = arr.map(Number);
         // // controleer of de data
         // console.log(arr);
 ```
+
+Ook heb ik de data op volgorde gezet zodat het concept in het prototype duidelijker en een bar chart werd die van klein naar groot werd gevisualiseerd. Dit heb ik gedaan met de volgende code:
+
+```js
+    let dataset = filtered.sort(d3.ascending);
+
+```
+
 Dit gedaan kon ik verder werken met de D3. Dit heb ik gedaan door de voorbeeld chart als in inspiratie te gebruiken van [freeCodeCamp.org](https://www.youtube.com/watch?v=C4t6qfHZ6Tw&t=482s).
 
 Waardoor ik mijn bar chart kon maken met de data die die ik heb opgeschoond.
@@ -127,3 +140,7 @@ Dit heb ik kunnen door de onderstaande code:
         .attr("height",200)
         .attr("src", (d, i) => ownPic[i])
 ```
+
+#Last minutes codes and ideas
+Samen met klasgenoot hebben we nog gekregen 
+
