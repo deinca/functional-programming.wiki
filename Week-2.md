@@ -28,10 +28,6 @@ Dit geïnventariseerd heb de onderstaande code kunnen opstellen:
     let dataArray = results.map(result => result.lengte.value);
     //console.log(dataArray)
     
-
-    //Van de data haal alle alleen de Afbeeldingen op
-    let dataPicLink = results.map(result => result.afb.value);
-    
     let x = dataArray;
     
     // Hieronder staat de verschoonde data van de json file
