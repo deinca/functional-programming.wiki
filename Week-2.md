@@ -63,9 +63,21 @@ Dit geïnventariseerd heb de onderstaande code kunnen opstellen:
 ## Concept 2.0 
 
 In de tussen tijd heb ik een gesprek feedback gesprek gehad met de opdrachtgever. Aan de hand van zijn feedback heb ik het concept iets aangepast. De interactieve board kan nu een match vinden bij het invoeren van zijn eigen lengte. Zo wordt er een object gevonden die net zo groot is als de de bezoeker of gebruiker die de lengte heeft ingevoerd.
+### Onderbouwing
+het onderwerp die ik heb gekozen is niet misschien niet zo relevant voor de museum maar dit kan in principe voor andere voorwerpen gebruikt worden zoals: wapens. Daarnaast kan dit een trigger te geven aan jonge bezoekers om toch naar de bepaalde voorwerpen te bekijken van het museum en zo hun nieuwsgierigheid te vergroten. Bovendien is de focus om de bezoekers en vooral kinderen en leuke ervaring/ belevenis te geven zodat ze het bezoeken van een museum niet snel vergeten door de: Match je lengte - concept.
 ![Concept tekening 1](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-10.jpg)
 ![Concept tekening 1](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-11.jpg)
 
 
-## Data D3 Chart graphic
- 
+#Data transformeren en in een D3 Chart graphic
+![D3 System](https://vegibit.com/wp-content/uploads/2015/05/Introduction-to-the-d3-js-library.png)
+Met de schone data moest ik in een korte tijd achter zien te komen hoe ik de data kan visualiseren in een bar chart.
+Hiervoor moest ik eerst de schone data die in een string werd terug gegeven omzetten in een array. Dit heb ik gedaan met de onderstaande code:
+
+```js
+// Haal de verschoonde data op en maak vna de string nummer naar array values.
+    let arr = cleaning;
+    arr = arr.map(Number);
+        // // controleer of de data
+        // console.log(arr);
+```
