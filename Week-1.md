@@ -131,10 +131,12 @@ Na veel uitproberen is het mij gelukt om deze functie te maken:
     //console.log(dataArray)
 ``` 
 Dit was mij gelukt door naar de video tutorial te bekijken van [The code train](https://www.youtube.com/watch?v=H4awPsyugS0&t=770s) :
+
 **Voorbeeld**
+
 ```js
 function multiplicator(factor){
     return x => return x * factor
 }
 ```
-De uitgebreide uitleg van deze bron staat in de pagina 
+De uitgebreide uitleg van deze bron staat in de pagina [Extra efforts](https://github.com/Loquino/functional-programming/wiki/Extra-effort)
