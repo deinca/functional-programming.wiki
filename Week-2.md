@@ -144,7 +144,8 @@ Voor in de toekomst voor mijn concept wil ik de volgende code in D3 uitwerken. D
         .attr("src", (d, i) => ownPic[i])
 ```
 
-#Last minutes codes and ideas
+# Last minutes codes and ideas
+
 Samen met klasgenoot hebben we nog gekeken naar wat nog beter kon in onze code, bijvoorbeeld:
 
 Importeren & porteren van javaScript functies
