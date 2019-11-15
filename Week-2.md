@@ -84,5 +84,46 @@ Hiervoor moest ik eerst de schone data die in een string werd terug gegeven omze
 ```
 Dit gedaan kon ik verder werken met de D3. Dit heb ik gedaan door de voorbeeld chart als in inspiratie te gebruiken van [freeCodeCamp.org](https://www.youtube.com/watch?v=C4t6qfHZ6Tw&t=482s).
 
-Waardoor ik mijn barchart kon maken met de data die die ik heb opgeschoond.
+Waardoor ik mijn bar chart kon maken met de data die die ik heb opgeschoond.
 ![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-13.png)
+
+Dit heb ik kunnen door de onderstaande code:
+```js
+ let filtered = ownLeng.filter(isBigEnough);
+    let dataset = filtered.sort(d3.ascending);
+    
+    let svgWidth = 6890, svgHeight = 350, barPadding = 5;
+    let barWidth = 25;
+    
+    // De canvas van het staf daigram 
+    let svg = d3.select('svg')
+        .attr("width", svgWidth)
+        .attr("height", svgHeight);
+    
+    // Haal de svg en maakt de staf diagramen aan
+    let barChart = svg.selectAll("rect")
+        .data(dataset)
+        .enter()
+        .append("rect", "p")
+        .attr("y", function(d) {
+             return svgHeight - d 
+        })
+        .attr("height", function(d) { 
+            return d; 
+        })
+        .attr("width", barWidth - barPadding)
+        .attr("transform", function (d, i) {
+            let translate = [barWidth * i, 0]; 
+            return "translate("+ translate +")";
+        });
+
+       
+        // Longshot idea voor afbeeldingen.
+        let alleenPics =  d3.select("article")
+        .data(dataset)
+        .enter()
+        .append("img")
+        .attr("width",200)
+        .attr("height",200)
+        .attr("src", (d, i) => ownPic[i])
+```
