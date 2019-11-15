@@ -39,6 +39,9 @@
 
 ‌13. 9 Ways To Remove  Elements From A JavaScript Array [Examples]. (2018, April 19). Love2Dev. Love2Dev. Retrieved November 14, 2019, from https://love2dev.com/blog/javascript-remove-from-array/
 
+14. freeCodeCamp.org. (2019). YouTube. YouTube. Retrieved November 15, 2019, from https://www.youtube.com/watch?v=C4t6qfHZ6Tw&t=482s
+
+
 ‌
 ‌
 
