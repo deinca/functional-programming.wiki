@@ -68,8 +68,7 @@ het onderwerp die ik heb gekozen is niet misschien niet zo relevant voor de muse
 ![Concept tekening 1](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-10.jpg)
 ![Concept tekening 1](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-11.jpg)
 
-
-#Data transformeren en in een D3 Chart graphic
+##Data transformeren en in een D3 Chart graphic
 ![D3 System](https://vegibit.com/wp-content/uploads/2015/05/Introduction-to-the-d3-js-library.png)
 
 Met de schone data moest ik in een korte tijd achter zien te komen hoe ik de data kan visualiseren in een bar chart.
