@@ -28,6 +28,7 @@ Helaas was ik deze dagen ziek en heb ik mij niet goed gevoeld om alles af te mak
 * Colleges van 2 gastsprekers 
 * Concept 2.0 bijwerken en verzinnen
 * Tutorials gegeken
+* 2 de schets gemaakt van het bijgewerkte concept
 
 ## 12 November Di
 * Data opgeschoond
@@ -38,4 +39,8 @@ Helaas was ik deze dagen ziek en heb ik mij niet goed gevoeld om alles af te mak
 * D3 tutorials 
 
 ## 14 November Do
+* Presentatie voobereiding
+* Query data proberen op te roepen in een ander functie
+
 ## 15 November Vr
+* Voorbereiding voor de einde beoordeling.
