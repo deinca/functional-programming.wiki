@@ -130,7 +130,10 @@ Dit heb ik kunnen door de onderstaande code:
             return "translate("+ translate +")";
         });
 
-       
+```
+
+Voor in de toekomst voor mijn concept wil ik de volgende code in D3 uitwerken. Deze code is geinspireert door de bovenstaande code:
+```js
         // Longshot idea voor afbeeldingen.
         let alleenPics =  d3.select("article")
         .data(dataset)
@@ -142,5 +145,45 @@ Dit heb ik kunnen door de onderstaande code:
 ```
 
 #Last minutes codes and ideas
-Samen met klasgenoot hebben we nog gekregen 
+Samen met klasgenoot hebben we nog gekeken naar wat nog beter kon in onze code, bijvoorbeeld:
 
+Importeren & porteren van javaScript functies
+```js
+export ...
+import { url, query, getData } from './query.js';
+```
+Een for loop om de opgeschoonde data neer te zetten in een nieuwe dataset door de onderstaande code:
+```js
+    // Verschoonde data transformeren en plaatsen in een nieuwe data -> in een nieuwe objecten. (code van Victor).
+    const restOfData = results.map(item => {
+        let newArr = {};
+        newArr.title = item.title.value;
+        newArr.pic = item.afb.value;
+        newArr.info = item.bes.value;
+        return newArr;
+       });
+       
+       
+    // Code gemaakt met behulp van Robert & Eyup (overgenomen van Victor). 
+    // - Deze code is gebruikt om de verschoonde data.lengte om hierboven in de nieuwe data te plaatsen.
+    for(let count=0; count < restOfData.length;count++){
+    
+    restOfData[count].size = arr[count]
+    }
+    const restOfDataWithSize = restOfData;
+        // // controleren of de loop werkt. 
+        // console.log(restOfDataWithSize);
+    
+    
+    // Specifieke nieuwe data values zetten in een variabel in deze case: elment.size & elment.pic
+    let ownLeng = restOfData.map(element => {
+        return element.size;
+    });
+    
+    let ownPic = restOfData.map(element => {
+        return element.pic;
+    }); 
+        // // controleer of de variablelen
+        // console.log(ownLeng);
+        // console.log(ownPic);
+```
