@@ -58,8 +58,8 @@ Voorbeelden
 
 ## Data design
 - Explorty data analisys
- - conducted an inventory to undertstand the dimensions and structure of data.
- - 
+- conducted an inventory to undertstand the dimensions and structure of data.
+
 User research
 - Understand context where when why who
 - geoguessr
@@ -71,9 +71,7 @@ Waht is interresting about the data ?
 For whom vou 
 
 ## Data sketching
--
--
--
+
 ## Experience design 
 
 ## Interaction Design 
@@ -82,8 +80,7 @@ For whom vou
 - Try not to requiere 
 
 ## design state & testing
--
--
+
 - test with users early and often to get deedback and uncover new isignt 
 
 crate step by step us cases to outline their proces
