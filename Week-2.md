@@ -98,7 +98,7 @@ Ook heb ik de data op volgorde gezet zodat het concept in het prototype duidelij
 Dit gedaan kon ik verder werken met de D3. Dit heb ik gedaan door de voorbeeld chart als in inspiratie te gebruiken van [freeCodeCamp.org](https://www.youtube.com/watch?v=C4t6qfHZ6Tw&t=482s).
 
 Waardoor ik mijn bar chart kon maken met de data die die ik heb opgeschoond.
-![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-13.png)
+![Aantekeningen](https://github.com/Loquino/functional-programming/blob/master/Proces%20afbeeldingen/Foto-12.png)
 
 Dit heb ik kunnen door de onderstaande code:
 ```js
