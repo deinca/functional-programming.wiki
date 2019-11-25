@@ -1,0 +1,31 @@
+Als ik mijn concept wil uitwerken heb ik het volgende uit de API database van NMVW nodig:
+* Lengte; dit heb ik nodig de objecten te filteren op lengte
+* Naam; dit heb ik nodig om de naam van de objecten te laten zien.
+* Afbeeldingen; dit heb ik nodig voor extra content om de informatie van de objecten te versterken.
+* Datum; Dit heb ik misschien nodig.
+* informatie; dit heb ik nodig om informatie weer te geven.
+* Oorsprong -> Plaats
+
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
+
+  <https://hdl.handle.net/20.500.11840/termmaster1248> skos:narrower* ?type .
+  ?type skos:prefLabel ?typeLabel .
+
+  ?cho edm:object ?type .
+  ?cho dc:title ?title .
+  ?cho dct:extent ?lengte.
+  ?cho dct:created ?datum.
+  ?cho edm:isShownBy ?afb.
+  ?cho dc:description ?bes.
+  FILTER langMatches(lang(?title), "ned")
+} LIMIT 10000
+
+```
