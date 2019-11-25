@@ -6,10 +6,11 @@ Hieronder kan je de inhoud van deze wiki zien.
 
 ## Inhoud
 ## Documentatie
-* [Cleaning Data]
 * [SparQl Querry]
+* [Cleaning Data]
 * [Functional programing]
 * [D3]
+
 ### Proces
 * [Week 1](https://github.com/Loquino/functional-programming/wiki/Week-1)
 * [Week 2](https://github.com/Loquino/functional-programming/wiki/Week-2)
