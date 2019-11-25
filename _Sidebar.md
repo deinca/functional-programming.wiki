@@ -1,6 +1,6 @@
 ## Inhoud
 ## Documentatie
-* [SparQl Querry]
+* [SparQl Querry](https://github.com/Loquino/functional-programming/wiki/SparQl-querry)
 * [Cleaning Data]
 * [Functional programing]
 * [D3]
