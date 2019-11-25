@@ -66,3 +66,5 @@ Binnen de `WHERE` functie zeg met de Sparql logica welke data opgehaald en gesto
 Zo haal ik dus specifieke variabelen van verschillende databases zodat ik die data kan ophalen als specifieke variabelen binnen bepaalde objecten die aangemaakt worden binnen de `WHERE` functie.
 
 ## Reflectie
+SparQl blijft voor mij een standaard die ik nog niet helemaal beheer maar het helpt mij om wel te begrijpen hoe complex een gebonden database kan zijn. Ik denk dat het mij heel veel tijd zou kosten om data op te halen als ik geen uitleg had gekregen van Ivo Zandhuis.
+Maar ik zag en geloof erin dat je veel meer kan met SparQl dan wat ik hierboven heb.
