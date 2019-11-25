@@ -1,4 +1,5 @@
 ## Inhoud
+* [Home](https://github.com/Loquino/functional-programming/wiki)
 ## Documentatie
 * [SparQl Querry](https://github.com/Loquino/functional-programming/wiki/SparQl-querry)
 * [Cleaning Data]
