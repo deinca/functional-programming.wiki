@@ -49,7 +49,7 @@ Met de onderstaande code kan begin ik mijn query de vormen. Dit doe ik door met 
 SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
 }
 ```
-Binnen de `WHERE` functie zeg met de sparql logica welke data opgehaald en gestopt moet worden in de geselecteerde variabelen.
+Binnen de `WHERE` functie zeg met de Sparql logica welke data opgehaald en gestopt moet worden in de geselecteerde variabelen.
 
 ```sparql
   <https://hdl.handle.net/20.500.11840/termmaster1248> skos:narrower* ?type .
@@ -63,5 +63,6 @@ Binnen de `WHERE` functie zeg met de sparql logica welke data opgehaald en gesto
   ?cho dc:description ?bes.
   FILTER langMatches(lang(?title), "ned")
 ```
+Zo haal ik dus specifieke variabelen van verschillende databases zodat ik die data kan ophalen als specifieke variabelen binnen bepaalde objecten die aangemaakt worden binnen de `WHERE` functie.
 
 ## Reflectie
