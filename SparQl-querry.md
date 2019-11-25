@@ -39,7 +39,12 @@ Als we eerst kijken naar de eerste prefix:
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 ```
 
-`rdf:` is een bepaalde variabel van een bepaalde database zoals: `<http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
+Met de `rdf:` wordt er bepaalde data ophaalt van bijvoorbeeld de volgende database:
+
+`<http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
+
+
+
 
 
 
