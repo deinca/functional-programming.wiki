@@ -1,9 +1,9 @@
 Als ik mijn concept wil uitwerken heb ik het volgende uit de API database van NMVW nodig:
-* Lengte -> dit heb ik nodig de objecten te filteren op lengte
-* Naam -> dit heb ik nodig om de naam van de objecten te laten zien.
-* Afbeeldingen -> dit heb ik nodig voor extra content om de informatie van de objecten te versterken.
-* Datum -> Dit heb ik misschien nodig.
-* informatie -> dit heb ik nodig om informatie weer te geven.
+* **Lengte:** dit heb ik nodig de objecten te filteren op lengte
+* **Naam:** dit heb ik nodig om de naam van de objecten te laten zien.
+* **Afbeeldingen:** dit heb ik nodig voor extra content om de informatie van de objecten te versterken.
+* **Datum:** Dit heb ik misschien nodig.
+* **informatie:** dit heb ik nodig om informatie weer te geven.
 * Oorsprong/Plaats -> dit heb ik nodig om achter te komen 
 
 ## SparQl Query 
