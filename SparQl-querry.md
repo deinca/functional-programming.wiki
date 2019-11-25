@@ -35,7 +35,8 @@ SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
 ### Prefixes
 Als we eerst kijken naar de eerste prefix:
 
-`PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
+`sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
 
 `rdf:` is een bepaalde variabel van een bepaalde database zoals: `<http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
 
