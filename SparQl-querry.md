@@ -43,9 +43,12 @@ Met de `rdf:` wordt er bepaalde data ophaalt van bijvoorbeeld de volgende databa
 
 `<http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
 
-
-
-
-
+### Select labels and Where
+Met de onderstaande code kan begin ik mijn query de vormen. Dit doe ik door met `SELECT` specifieke waardes terug op krijgen in objecten.
+```sparql
+SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
+}
+```
+Binnen de WHERE functie 
 
 ## Reflectie
