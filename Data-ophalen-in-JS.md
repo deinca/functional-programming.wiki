@@ -33,14 +33,6 @@ SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
 // Daan voor vragen voor promises 
 // Wiebe voor klein naar groot
 
-
-/*
-//
-  - Van uit een functie
-  - Van uit een promises.
-//
-
-*/
   //Test if the endpoint is up and print result to page 
   // (you can improve this script by making the next part of this function wait for a succesful result)
 
@@ -51,6 +43,7 @@ export async function getData(url, query) {
     let fetched = await fetch(url+ "?query=" + encodeURIComponent(query) + "&format=json")
     .then(res => res.json())
     .then(json => {
+
       const dataKi =  json.results.bindings;
       let dataArrayKi = dataKi.map(dataKi => dataKi);
       return dataArrayKi;
@@ -61,4 +54,4 @@ return fetched;
 };
 
 ```
-Door deze code te gebruiken kan ik de rouwe data loggen in de console van mijn favoriete browser. 
+Door deze code te gebruiken kan ik de rouwe data loggen in de console van mijn favoriete browser.
