@@ -3,8 +3,8 @@ Als ik mijn concept wil uitwerken heb ik het volgende uit de API database van NM
 * **Naam:** dit heb ik nodig om de naam van de objecten te laten zien.
 * **Afbeeldingen:** dit heb ik nodig voor extra content om de informatie van de objecten te versterken.
 * **Datum:** Dit heb ik misschien nodig.
-* **informatie:** dit heb ik nodig om informatie weer te geven.
-* Oorsprong/Plaats -> dit heb ik nodig om achter te komen 
+* **Beschrijving:** dit heb ik nodig om informatie weer te geven.
+* **Oorsprong/Plaats:** -> dit heb ik nodig om achter te komen waar het object vandaan komt.
 
 ## SparQl Query 
 Met de onderstaande query ga ik de variabelen die ik hierboven heb benoemd ophalen van de database. Dit ga ik per stap uitleggen hoe ik dit heb gedaan.
