@@ -2,7 +2,10 @@
 * [Home](https://github.com/Loquino/functional-programming/wiki)
 ## Documentatie
 * [SparQl Querry](https://github.com/Loquino/functional-programming/wiki/SparQl-querry)
-* [Cleaning Data]
+* [Cleaning Data](https://github.com/Loquino/functional-programming/wiki/Cleaning-Data)
+  * [Data ophalen in JS](#)
+  * [Data opschonen](#)
+  * [Data transformeren](#)
 * [Functional programing]
 * [D3]
 
