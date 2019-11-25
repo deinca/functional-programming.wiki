@@ -7,7 +7,10 @@ Hieronder kan je de inhoud van deze wiki zien.
 ## Inhoud
 ## Documentatie
 * [SparQl Querry](https://github.com/Loquino/functional-programming/wiki/SparQl-querry)
-* [Cleaning Data]
+* [Cleaning Data](https://github.com/Loquino/functional-programming/wiki/Cleaning-Data)
+ * [Data ophalen in JS](#)
+ * [Data opschonen](#)
+ * [Data transformeren](#)
 * [Functional programing]
 * [D3]
 
