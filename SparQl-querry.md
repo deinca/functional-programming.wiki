@@ -49,6 +49,19 @@ Met de onderstaande code kan begin ik mijn query de vormen. Dit doe ik door met 
 SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
 }
 ```
-Binnen de WHERE functie 
+Binnen de `WHERE` functie zeg met de sparql logica welke data opgehaald en gestopt moet worden in de geselecteerde variabelen.
+
+```sparql
+  <https://hdl.handle.net/20.500.11840/termmaster1248> skos:narrower* ?type .
+  ?type skos:prefLabel ?typeLabel .
+
+  ?cho edm:object ?type .
+  ?cho dc:title ?title .
+  ?cho dct:extent ?lengte.
+  ?cho dct:created ?datum.
+  ?cho edm:isShownBy ?afb.
+  ?cho dc:description ?bes.
+  FILTER langMatches(lang(?title), "ned")
+```
 
 ## Reflectie
