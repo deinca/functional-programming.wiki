@@ -6,6 +6,9 @@ Als ik mijn concept wil uitwerken heb ik het volgende uit de API database van NM
 * informatie -> dit heb ik nodig om informatie weer te geven.
 * Oorsprong/Plaats -> dit heb ik nodig om achter te komen 
 
+## SparQl Query 
+Met de onderstaande query ga ik de variabelen die ik hierboven heb benoemd ophalen van de database. Dit ga ik per stap uitleggen hoe ik dit heb gedaan.
+
 ```sparql
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
@@ -29,6 +32,10 @@ SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
 } LIMIT 10000
 
 ```
+### Prefixes
+Als we eerst kijken naar de eerste prefix:
+`PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
+`rdf:` is een bepaalde variabel van een bepaalde database zoals: `<http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
 
 
 
