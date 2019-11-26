@@ -51,4 +51,4 @@ return fetched;
 };
 
 ```
-Door deze code te gebruiken kan ik de rouwe data loggen in de console in mijn favoriete browser. 
+Door deze code te gebruiken kan ik de ruwe data loggen in de console in mijn favoriete browser. 
