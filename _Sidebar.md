@@ -3,9 +3,9 @@
 ## Documentatie
 * [SparQl Querry](https://github.com/Loquino/functional-programming/wiki/SparQl-querry)
 * [Cleaning Data](https://github.com/Loquino/functional-programming/wiki/Cleaning-Data)
-  * [Data ophalen in JS](#)
+  * [Data ophalen in JS](https://github.com/Loquino/functional-programming/wiki/Data-ophalen-in-JS)
   * [Data opschonen](https://github.com/Loquino/functional-programming/wiki/Data-opschonen)
-  * [Data transformeren](#)
+  * [Data transformeren](https://github.com/Loquino/functional-programming/wiki/Data-transformeren)
 * [Functional programing]
 * [D3]
 
