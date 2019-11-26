@@ -1,6 +1,7 @@
 Om de SparQl code te gebruiken heb ik besloten om de code te gebruiken die ik heb gebruikt bij de 'front-end applications'. De onderstaande code is gemaakt door Laurens. 
 
 ```JS
+
 // Databases
 export const url ="https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-15/sparql"
 
@@ -30,9 +31,6 @@ SELECT ?cho ?title ?typeLabel ?lengte ?datum ?afb ?bes WHERE {
 } LIMIT 10000
 
 `
-// Daan voor vragen voor promises 
-// Wiebe voor klein naar groot
-
   //Test if the endpoint is up and print result to page 
   // (you can improve this script by making the next part of this function wait for a succesful result)
 
@@ -43,10 +41,9 @@ export async function getData(url, query) {
     let fetched = await fetch(url+ "?query=" + encodeURIComponent(query) + "&format=json")
     .then(res => res.json())
     .then(json => {
-
-      const dataKi =  json.results.bindings;
-      let dataArrayKi = dataKi.map(dataKi => dataKi);
-      return dataArrayKi;
+      const queryData =  json.results.bindings;
+      let rawData = queryData.map(queryData => queryData);
+      return rawData;
     });
    
 return fetched;
@@ -54,4 +51,4 @@ return fetched;
 };
 
 ```
-Door deze code te gebruiken kan ik de rouwe data loggen in de console van mijn favoriete browser.
+Door deze code te gebruiken kan ik de rouwe data loggen in de console in mijn favoriete browser. 
