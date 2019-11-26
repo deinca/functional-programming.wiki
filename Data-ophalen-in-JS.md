@@ -51,6 +51,6 @@ return fetched;
 };
 
 ```
-Door deze code te gebruiken kan ik de rauwe data loggen in de console in mijn favoriete browser. Hoe Laurens dit heeft gedaan is voor mij een vraag en hem een weet maar het helpt mij om deze functie te exporteren en importeren. Zo kan ik deze functie gebruiken in een andere js file om de data te verschonen. 
+Door deze code te gebruiken kan ik de rauwe data loggen in de console in mijn favoriete browser. Hoe Laurens dit heeft gedaan is voor mij een vraag en voor hem een weet maar het helpt mij om deze functie te exporteren en importeren. Hierdoor kan ik deze functie gebruiken in een andere js file om de rauwe data te verschonen.
 
 [Bekijk hier hoe ik de data heb verschoont.](https://github.com/Loquino/functional-programming/wiki/Data-opschonen)
