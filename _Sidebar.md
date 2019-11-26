@@ -4,7 +4,7 @@
 * [SparQl Querry](https://github.com/Loquino/functional-programming/wiki/SparQl-querry)
 * [Cleaning Data](https://github.com/Loquino/functional-programming/wiki/Cleaning-Data)
   * [Data ophalen in JS](#)
-  * [Data opschonen](#)
+  * [Data opschonen](https://github.com/Loquino/functional-programming/wiki/Data-opschonen)
   * [Data transformeren](#)
 * [Functional programing]
 * [D3]
